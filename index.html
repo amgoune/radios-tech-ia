@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Radios Tech &amp; IA</title>
-<meta name="description" content="19 radios en direct : informatique, IA et actualité, en français, en anglais, du Maroc, et musique internationale.">
+<meta name="description" content="27 radios en direct : informatique, IA et actualité, en français, en anglais, du Maroc, et musique internationale.">
 <style>
 /* Mise en page : liste de stations filtrable, lecteur fixé en bas de l'écran. */
 :root {
@@ -157,7 +157,15 @@ const RADIOS = [
   { id: "atlantic",  g: "ma", code: "ATL", nom: "Atlantic Radio",        desc: "Économie et actualité du Maroc", url: "https://atlantic-sonic.nindohost.net:9300/stream" },
   { id: "medi1",     g: "ma", code: "M1",  nom: "Médi 1 Radio",          desc: "Information Maghreb", url: "https://cdn.live.easybroadcast.io/live/83_medi1radio-maghreb_8s9i4bn/playlist.m3u8", hls: true },
   { id: "hitradio",  g: "ma", code: "HIT", nom: "Hit Radio",             desc: "Musique et divertissement, Maroc", url: "https://hitradio-maroc.ice.infomaniak.ch/hitradio-maroc-128.mp3" },
-  { id: "mfm",       g: "ma", code: "MFM", nom: "MFM Radio",             desc: "Musique et actualité du Maroc", url: "https://mfm.ice.infomaniak.ch/mfm-128.mp3" },
+  { id: "mfm",       g: "ma", code: "MFM", nom: "MFM Radio",             desc: "Musique et actualité du Maroc", url: "https://a5.asurahosting.com:7980/radio.mp3" },
+  { id: "mars",      g: "ma", code: "MRS", nom: "Radio Mars",            desc: "Sport et musique, Maroc", url: "https://radiomars.ice.infomaniak.ch/radiomars-128.mp3" },
+  { id: "aswat",     g: "ma", code: "ASW", nom: "Radio Aswat",           desc: "Musique marocaine, arabe et internationale", url: "https://aswat.ice.infomaniak.ch/aswat-high.mp3" },
+  { id: "uradio",    g: "ma", code: "U",   nom: "U Radio",               desc: "Tubes des années 80 à aujourd'hui, Maroc", url: "https://uradio-aac.ice.infomaniak.ch/uradio.aac" },
+  { id: "medi1hits", g: "ma", code: "M1H", nom: "Médi 1 Hits",           desc: "Tubes, playlist de Médi 1", url: "https://cdn.live.easybroadcast.io/medi1radio/Hits" },
+  { id: "medi1tarab",g: "ma", code: "M1T", nom: "Médi 1 Tarab",          desc: "Tarab et musique arabe classique, Médi 1", url: "https://cdn.live.easybroadcast.io/medi1radio/Tarab" },
+  { id: "medina",    g: "ma", code: "MED", nom: "Medina FM",             desc: "Musique marocaine et actualité", url: "https://medinafm.ice.infomaniak.ch/medinafm-128.mp3" },
+  { id: "skyrockma", g: "ma", code: "SKY", nom: "Skyrock Casablanca",    desc: "Rap et tubes", url: "https://icecast.skyrock.net/s/casa_aac_64k" },
+  { id: "onlyrai",   g: "ma", code: "RAI", nom: "Only Rai",              desc: "Raï 24 h/24", url: "https://onlyrai.ice.infomaniak.ch/onlyrai-high.mp3" },
   { id: "fip",       g: "mu", code: "FIP", nom: "FIP",                   desc: "Paris : jazz, rock, monde, électro, sans pub", url: "https://icecast.radiofrance.fr/fip-midfi.mp3" },
   { id: "paradise",  g: "mu", code: "RP",  nom: "Radio Paradise",        desc: "Californie : rock, pop, monde, mélangés à la main", url: "https://stream.radioparadise.com/mp3-128" },
   { id: "kexp",      g: "mu", code: "KXP", nom: "KEXP",                  desc: "Seattle : indé, découvertes, sessions live", url: "https://kexp-mp3-128.streamguys1.com/kexp128.mp3" },
